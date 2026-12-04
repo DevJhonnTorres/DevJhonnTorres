@@ -70,25 +70,10 @@
   </g>
   <g transform="translate(12 66)"><g class="blk" style="animation-delay:0.00s">
     <rect class="card" width="160" height="184" rx="8"/>
-    <text x="12" y="24" class="h">BLOCK #214</text>
-    <text x="12" y="46" class="k">hash</text>
-    <text x="46" y="46" class="v hash">0x19e8c6de9efb</text>
-    <rect class="type" style="animation-delay:0.40s" x="45" y="35" width="110" height="14"/>
-    <text x="12" y="63" class="k">prev</text>
-    <text x="46" y="63" class="v">0xbb7096d98772</text>
-    <line x1="12" x2="148" y1="76" y2="76" class="sep"/>
-    <rect x="12" y="86" width="51.599999999999994" height="18" rx="9" fill="#8b949e" fill-opacity=".15" stroke="#8b949e" stroke-opacity=".6"/>
-    <text x="37.8" y="99" class="chip" fill="#8b949e" text-anchor="middle">commit</text>
-    <text x="12" y="124" class="msg">Initial commit</text>
-    <text x="12" y="164" class="k">⎇ webshark</text>
-    <text x="12" y="178" class="k">◷ 2026-11-22</text>
-  </g></g>
-  <g transform="translate(206 66)"><g class="blk" style="animation-delay:0.35s">
-    <rect class="card" width="160" height="184" rx="8"/>
     <text x="12" y="24" class="h">BLOCK #215</text>
     <text x="12" y="46" class="k">hash</text>
     <text x="46" y="46" class="v hash">0x63399dbdd1bf</text>
-    <rect class="type" style="animation-delay:0.75s" x="45" y="35" width="110" height="14"/>
+    <rect class="type" style="animation-delay:0.40s" x="45" y="35" width="110" height="14"/>
     <text x="12" y="63" class="k">prev</text>
     <text x="46" y="63" class="v">0x19e8c6de9efb</text>
     <line x1="12" x2="148" y1="76" y2="76" class="sep"/>
@@ -99,12 +84,12 @@
     <text x="12" y="164" class="k">⎇ zynexlabs</text>
     <text x="12" y="178" class="k">◷ 2026-11-24</text>
   </g></g>
-  <g transform="translate(400 66)"><g class="blk" style="animation-delay:0.70s">
+  <g transform="translate(206 66)"><g class="blk" style="animation-delay:0.35s">
     <rect class="card" width="160" height="184" rx="8"/>
     <text x="12" y="24" class="h">BLOCK #216</text>
     <text x="12" y="46" class="k">hash</text>
     <text x="46" y="46" class="v hash">0xd8596c040053</text>
-    <rect class="type" style="animation-delay:1.10s" x="45" y="35" width="110" height="14"/>
+    <rect class="type" style="animation-delay:0.75s" x="45" y="35" width="110" height="14"/>
     <text x="12" y="63" class="k">prev</text>
     <text x="46" y="63" class="v">0x63399dbdd1bf</text>
     <line x1="12" x2="148" y1="76" y2="76" class="sep"/>
@@ -115,12 +100,12 @@
     <text x="12" y="164" class="k">⎇ zynexlabs</text>
     <text x="12" y="178" class="k">◷ 2026-11-28</text>
   </g></g>
-  <g transform="translate(594 66)"><g class="blk" style="animation-delay:1.05s">
+  <g transform="translate(400 66)"><g class="blk" style="animation-delay:0.70s">
     <rect class="card" width="160" height="184" rx="8"/>
     <text x="12" y="24" class="h">BLOCK #217</text>
     <text x="12" y="46" class="k">hash</text>
     <text x="46" y="46" class="v hash">0xe48c1c5960be</text>
-    <rect class="type" style="animation-delay:1.45s" x="45" y="35" width="110" height="14"/>
+    <rect class="type" style="animation-delay:1.10s" x="45" y="35" width="110" height="14"/>
     <text x="12" y="63" class="k">prev</text>
     <text x="46" y="63" class="v">0xd8596c040053</text>
     <line x1="12" x2="148" y1="76" y2="76" class="sep"/>
@@ -131,12 +116,28 @@
     <text x="12" y="164" class="k">⎇ zynexlabs</text>
     <text x="12" y="178" class="k">◷ 2026-12-03</text>
   </g></g>
+  <g transform="translate(594 66)"><g class="blk" style="animation-delay:1.05s">
+    <rect class="card" width="160" height="184" rx="8"/>
+    <text x="12" y="24" class="h">BLOCK #218</text>
+    <text x="12" y="46" class="k">hash</text>
+    <text x="46" y="46" class="v hash">0x2a512d5bf918</text>
+    <rect class="type" style="animation-delay:1.45s" x="45" y="35" width="110" height="14"/>
+    <text x="12" y="63" class="k">prev</text>
+    <text x="46" y="63" class="v">0xe48c1c5960be</text>
+    <line x1="12" x2="148" y1="76" y2="76" class="sep"/>
+    <rect x="12" y="86" width="51.599999999999994" height="18" rx="9" fill="#8b949e" fill-opacity=".15" stroke="#8b949e" stroke-opacity=".6"/>
+    <text x="37.8" y="99" class="chip" fill="#8b949e" text-anchor="middle">commit</text>
+    <text x="12" y="124" class="msg">Merge pull request #1</text>
+    <text x="12" y="140" class="msg">from…</text>
+    <text x="12" y="164" class="k">⎇ puente402</text>
+    <text x="12" y="178" class="k">◷ 2026-12-04</text>
+  </g></g>
   <g transform="translate(788 66)"><g class="blk" style="animation-delay:1.40s">
     <rect class="card mining" width="160" height="184" rx="8"/>
     <rect class="found" width="160" height="184" rx="8"/>
-    <text x="12" y="24" class="h">BLOCK #218</text>
+    <text x="12" y="24" class="h">BLOCK #219</text>
     <text x="12" y="46" class="k">prev</text>
-    <text x="46" y="46" class="v">0xe48c1c5960be</text>
+    <text x="46" y="46" class="v">0x2a512d5bf918</text>
     <text x="12" y="63" class="k">diff</text>
     <text x="46" y="63" class="v">0x0000ffff</text>
     <line x1="12" x2="148" y1="76" y2="76" class="sep"/>
@@ -161,6 +162,6 @@
     <text x="12" y="178" class="k">◷ pending</text>
   </g></g>
 <line x1="12" x2="948" y1="278" y2="278" class="sep"/>
-<text x="16" y="304" class="stat">blocks mined <tspan class="n">217</tspan>   ·   repos <tspan class="n">62</tspan>   ·   last block <tspan class="n">2026-12-03</tspan></text>
-<text x="944" y="304" class="sub" text-anchor="end">synced 2026-12-03 19:18 UTC</text>
+<text x="16" y="304" class="stat">blocks mined <tspan class="n">218</tspan>   ·   repos <tspan class="n">63</tspan>   ·   last block <tspan class="n">2026-12-04</tspan></text>
+<text x="944" y="304" class="sub" text-anchor="end">synced 2026-12-04 12:51 UTC</text>
 </svg>
